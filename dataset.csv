@@ -1,0 +1,66 @@
+question,intent,answer
+What is the college timing?,timing,Our college timing is 9:00 AM to 4:00 PM.
+When does college start?,timing,Our college timing is 9:00 AM to 4:00 PM.
+What time does college close?,timing,Our college timing is 9:00 AM to 4:00 PM.
+Tell me the college hours,timing,Our college timing is 9:00 AM to 4:00 PM.
+What are the working hours of the college?,timing,Our college timing is 9:00 AM to 4:00 PM.
+When do classes begin in the morning?,timing,Our college timing is 9:00 AM to 4:00 PM.
+How can I apply for admission?,admission,You can apply for admission online through the college website or visit the admission office.
+What is the admission process?,admission,You can apply for admission online through the college website or visit the admission office.
+When does the admission form get released?,admission,You can apply for admission online through the college website or visit the admission office.
+How do I get admission in this college?,admission,You can apply for admission online through the college website or visit the admission office.
+Is online admission available?,admission,You can apply for admission online through the college website or visit the admission office.
+What documents are required for admission?,admission,"You will need your marksheets, transfer certificate, ID proof and passport size photos for admission."
+Which documents do I need to submit for admission?,admission,"You will need your marksheets, transfer certificate, ID proof and passport size photos for admission."
+What is the total fee structure?,fees,"The annual fee structure varies by course, please check the fees section on the college website."
+How much is the semester fee?,fees,"The annual fee structure varies by course, please check the fees section on the college website."
+What is the fee for BCA course?,fees,"The annual fee structure varies by course, please check the fees section on the college website."
+Can I pay fees online?,fees,"Yes, fees can be paid online through the student portal using net banking or card."
+Is there any scholarship available?,fees,"Yes, merit and need based scholarships are available, contact the accounts office for details."
+Do you offer scholarships?,fees,"Yes, merit and need based scholarships are available, contact the accounts office for details."
+Where is the library located?,library,The library is located on the ground floor of the main academic block.
+What are the library timings?,library,The library is open from 9:00 AM to 6:00 PM on all working days.
+How many books can I issue from library?,library,Students can issue up to 3 books at a time for a period of 15 days.
+Can I renew library books online?,library,"Yes, library books can be renewed online through the library portal."
+Is Wi-Fi available in library?,library,"Yes, free Wi-Fi is available in the library and campus."
+When are the semester exams?,exam,"Semester exams are usually conducted in November and April, exact dates are on the notice board."
+What is the exam schedule?,exam,"Semester exams are usually conducted in November and April, exact dates are on the notice board."
+How can I check my exam results?,exam,You can check your exam results on the college website under the results section.
+What is the minimum attendance required for exams?,exam,A minimum of 75% attendance is required to be eligible for exams.
+Is there a re-exam option if I fail?,exam,"Yes, a supplementary exam is conducted for students who fail in the regular exam."
+Does the college provide hostel facility?,hostel,"Yes, the college provides separate hostel facilities for boys and girls."
+What is the hostel fee?,hostel,"Hostel fees vary by room type, please contact the hostel warden for details."
+Is mess facility available in hostel?,hostel,"Yes, mess facility with breakfast, lunch and dinner is available in the hostel."
+How do I apply for hostel accommodation?,hostel,You can apply for hostel accommodation through the hostel office after admission.
+Does the college have a placement cell?,placement,"Yes, the college has a dedicated placement cell that organizes campus recruitment drives."
+Which companies visit for placements?,placement,"Companies like TCS, Infosys, Wipro and several startups visit for campus placements."
+What is the average placement package?,placement,The average placement package ranges between 3 to 6 LPA depending on the course and company.
+How can I prepare for placements?,placement,"The placement cell conducts training sessions, mock interviews and aptitude tests to help you prepare."
+Is there any sports facility in college?,sports,"Yes, the college has facilities for cricket, basketball, badminton and indoor games."
+Does the college have a gym?,sports,"Yes, the college has a well equipped gym for students."
+What extracurricular activities are available?,sports,"The college offers sports, cultural clubs, coding clubs and various student societies."
+Who is the college principal?,contact,You can find details about the principal and faculty on the About Us page of the college website.
+How can I contact the college office?,contact,You can contact the college office at the email and phone number listed on the contact page of the website.
+What is the college address?,contact,The college address is available on the Contact Us page of the official website.
+Hello,greeting,Hello! I am your college assistant. Ask me anything about the college.
+Hi,greeting,Hi there! How can I help you today?
+Hey,greeting,Hey! Feel free to ask me any question about the college.
+Good morning,greeting,Good morning! How may I assist you today?
+Thank you,thanks,You're welcome! Let me know if you have any other questions.
+Thanks a lot,thanks,You're welcome! Happy to help anytime.
+Bye,bye,Goodbye! Have a great day.
+See you later,bye,Goodbye! Feel free to come back if you have more questions.
+Tell me about campus placements,placement,"Yes, the college has a dedicated placement cell that organizes campus recruitment drives."
+What companies come for campus recruitment?,placement,"Companies like TCS, Infosys, Wipro and several startups visit for campus placements."
+What is the placement percentage?,placement,"The placement cell conducts training sessions, mock interviews and aptitude tests to help you prepare."
+Is there a placement cell in college?,placement,"Yes, the college has a dedicated placement cell that organizes campus recruitment drives."
+Does the college have sports ground?,sports,"Yes, the college has facilities for cricket, basketball, badminton and indoor games."
+Are there any clubs or societies?,sports,"The college offers sports, cultural clubs, coding clubs and various student societies."
+What is the college email id?,contact,You can contact the college office at the email and phone number listed on the contact page of the website.
+How do I reach the college?,contact,The college address is available on the Contact Us page of the official website.
+Hii,greeting,Hi there! How can I help you today?
+What's up,greeting,Hey! Feel free to ask me any question about the college.
+Thank you so much,thanks,You're welcome! Happy to help anytime.
+"Great, thanks",thanks,You're welcome! Let me know if you have any other questions.
+Goodbye,bye,Goodbye! Have a great day.
+Ok bye,bye,Goodbye! Feel free to come back if you have more questions.
